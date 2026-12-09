@@ -342,3 +342,16 @@ textarea{resize:vertical}
   .js .reveal{opacity:1;transform:none}
   .btn:hover,.card:hover{transform:none}
 }
+
+/* ---------- SEO: antetítulo dentro del H1 (mismo aspecto visual que .eyebrow) ---------- */
+.hero h1 .hero-kicker{display:block;font-size:.78rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--color-claro);margin:0 0 1rem;line-height:1.5}
+.hero h1 .hero-headline{display:block;color:var(--color-navy)}
+.hero h1 .hero-headline span{color:var(--color-claro)}
+
+/* ---------- SEO local: sectores ---------- */
+.zones{margin-top:1.5rem;background:#fff;border:1px solid var(--color-line);border-radius:24px;padding:clamp(1.75rem,4vw,2.75rem)}
+.zones h3{font-size:1.25rem;margin-bottom:.6rem}
+.zones p{margin:0;color:var(--color-muted);font-size:.98rem}
+.zone-list{list-style:none;padding:0;margin:1.25rem 0;display:flex;flex-wrap:wrap;gap:.6rem}
+.zone-list li{display:inline-flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:500;color:var(--color-navy);background:var(--color-soft);border:1px solid var(--color-line);border-radius:999px;padding:.45rem .95rem}
+.zone-list li::before{content:"";width:7px;height:7px;transform:rotate(45deg);background:var(--color-claro);border-radius:1px;flex-shrink:0}

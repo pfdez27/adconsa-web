@@ -2,35 +2,34 @@
 <html lang="es-DO">
 <head>
   <meta charset="utf-8">
-  <!-- VERSIÓN DE PRUEBA: no indexar (quitar al publicar en el dominio definitivo) -->
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ADCONSA | Administración de condominios en Santo Domingo desde 2010</title>
-  <meta name="description" content="ADCONSA administra condominios en Santo Domingo desde 2010: cobro de cuotas, reporte mensual, pago de servicios, mantenimiento, personal, cloración de cisterna y asambleas. Transparencia total: ADCONSA no tiene firma en las cuentas del condominio. Solicite su cotización.">
+  <title>Administradora de condominios en Santo Domingo | ADCONSA</title>
+  <meta name="description" content="Administradora de condominios en Santo Domingo desde 2010. Cobro de cuotas, reporte mensual y pago de servicios. ADCONSA no tiene firma en la cuenta del condominio.">
   <meta name="theme-color" content="#262262">
-  <!-- [SUPUESTO] Dominio tomado del correo sc@adconsasrl.com; confirmar -->
   <link rel="canonical" href="https://www.adconsasrl.com/">
 
   <!-- Open Graph / redes sociales -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_DO">
   <meta property="og:site_name" content="ADCONSA">
-  <meta property="og:title" content="ADCONSA | Transparencia total en la administración de su condominio">
-  <meta property="og:description" content="Administración de condominios en Santo Domingo desde 2010. Transparencia total: ADCONSA no tiene firma en las cuentas del condominio.">
+  <meta property="og:title" content="Administradora de condominios en Santo Domingo | ADCONSA">
+  <meta property="og:description" content="Administración de condominios y torres residenciales en Santo Domingo desde 2010. Transparencia total: ADCONSA no tiene firma en las cuentas del condominio.">
   <meta property="og:url" content="https://www.adconsasrl.com/">
-  <!-- og:image apunta a la versión de prueba publicada; cambiar al dominio definitivo -->
-  <meta property="og:image" content="https://pfdez27.github.io/adconsa-web/assets/og-image.png">
+  <meta property="og:image" content="https://www.adconsasrl.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Logo de ADCONSA, administración de condominios">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ADCONSA | Administración de condominios en Santo Domingo">
+  <meta name="twitter:title" content="Administradora de condominios en Santo Domingo | ADCONSA">
   <meta name="twitter:description" content="Las cuentas de su condominio siempre en manos de los propietarios. Desde 2010 en Santo Domingo.">
-  <meta name="twitter:image" content="https://pfdez27.github.io/adconsa-web/assets/og-image.png">
+  <meta name="twitter:image" content="https://www.adconsasrl.com/assets/og-image.png">
 
   <!-- Favicon: versión "Solo ícono" del brandbook -->
   <link rel="icon" href="assets/brand/logo_icono.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,25 +39,158 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "ADCONSA",
-    "description": "Administración de condominios en Santo Domingo desde 2010.",
-    "foundingDate": "2010",
-    "areaServed": "Santo Domingo, República Dominicana",
-    "url": "https://www.adconsasrl.com/",
-    "logo": "https://pfdez27.github.io/adconsa-web/assets/brand/logo_principal.png",
-    "telephone": ["+1-809-304-9035", "+1-849-936-3059", "+1-829-304-9057"],
-    "email": "sc@adconsasrl.com",
-    "taxID": "130684979",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Calle Rómulo Betancourt #1254, Sector Bella Vista",
-      "addressLocality": "Santo Domingo",
-      "addressCountry": "DO"
-    },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "12:00" }
+    "@graph": [
+      {
+        "@type": ["ProfessionalService", "LocalBusiness"],
+        "@id": "https://www.adconsasrl.com/#negocio",
+        "name": "ADCONSA",
+        "legalName": "ADCONSA SRL",
+        "description": "Administradora de condominios y torres residenciales en Santo Domingo desde 2010.",
+        "url": "https://www.adconsasrl.com/",
+        "logo": "https://www.adconsasrl.com/assets/brand/logo_principal.png",
+        "image": "https://www.adconsasrl.com/assets/og-image.png",
+        "telephone": "+1-809-304-9035",
+        "email": "sc@adconsasrl.com",
+        "foundingDate": "2010",
+        "taxID": "130684979",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle Rómulo Betancourt #1254, Sector Bella Vista",
+          "addressLocality": "Santo Domingo",
+          "addressCountry": "DO"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Santo Domingo" },
+          { "@type": "Place", "name": "Naco, Santo Domingo" },
+          { "@type": "Place", "name": "Piantini, Santo Domingo" },
+          { "@type": "Place", "name": "Evaristo Morales, Santo Domingo" },
+          { "@type": "Place", "name": "Bella Vista, Santo Domingo" }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": ["+1-809-304-9035", "+1-849-936-3059", "+1-829-304-9057"],
+            "email": "sc@adconsasrl.com",
+            "availableLanguage": "Spanish"
+          }
+        ],
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "12:00" }
+        ],
+        "knowsAbout": "Administración de condominios",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios de administración de condominios",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cobro de cuotas de mantenimiento" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reporte mensual de ingresos y egresos" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pago de servicios del edificio" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coordinación y supervisión de mantenimientos" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gestión de personal" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloración semanal de cisterna y fumigación" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asistencia a asambleas de propietarios" } }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.adconsasrl.com/#sitio",
+        "url": "https://www.adconsasrl.com/",
+        "name": "ADCONSA",
+        "inLanguage": "es-DO",
+        "publisher": { "@id": "https://www.adconsasrl.com/#negocio" }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.adconsasrl.com/#preguntas",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Qué incluye la administración de condominios de ADCONSA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Incluye el cobro de cuotas de mantenimiento, el reporte mensual de ingresos y egresos (entregado en los primeros 10 días hábiles del mes siguiente), el pago de servicios del edificio (agua, electricidad, basura, combustible, gas común, ascensor y planta eléctrica), la coordinación y supervisión de mantenimientos, la gestión de personal, la cloración semanal de cisterna y fumigación, y la asistencia a asambleas de propietarios."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿En qué sectores de Santo Domingo trabajan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Administramos condominios y torres residenciales en Santo Domingo, en sectores como Naco, Piantini, Evaristo Morales, Bella Vista, La Julia, Honduras y Ave. Anacaona. Nuestra oficina está en Bella Vista, en la Calle Rómulo Betancourt #1254."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿ADCONSA maneja el dinero del condominio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gestionamos los cobros y pagos, pero no tenemos firma en las cuentas: las firmas son de la Junta y nuestro acceso al banco es solo de lectura. Cada gasto extraordinario lleva dos cotizaciones y la aprobación escrita de la Junta."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta la administración?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La tarifa se define luego de visitar el edificio. Conocemos el condominio y sus necesidades, y le presentamos una propuesta clara. Solicite una visita y le contactamos para coordinarla."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Desde cuándo trabaja ADCONSA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Desde 2010 administramos condominios en Santo Domingo, con el mismo compromiso de transparencia y cercanía."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué tipo de condominios administran?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Condominios y torres residenciales en Santo Domingo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo sabré en qué se usa el dinero del condominio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La transparencia es la base de nuestro trabajo. Le entregamos un reporte de ingresos y gastos con sus soportes en los primeros 10 días hábiles de cada mes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo manejan las cuotas atrasadas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Damos seguimiento a cada cuota pendiente y enviamos recordatorios a los propietarios."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué pasa con la administración actual si decidimos cambiar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Coordinamos una transición ordenada: recibimos la documentación, revisamos las cuentas y nos aseguramos de que los servicios del condominio no se interrumpan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo pueden los residentes comunicarse con ustedes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Por teléfono, WhatsApp y correo electrónico. Le damos seguimiento a cada solicitud hasta que queda resuelta."
+        }
+      }
     ]
   }
   </script>
@@ -102,8 +234,10 @@
     <section class="hero" aria-labelledby="hero-titulo">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow reveal">Administración de condominios en Santo Domingo desde 2010</p>
-          <h1 id="hero-titulo" class="reveal" style="--d:.05s">Transparencia total: <span>las cuentas de su condominio siempre en manos de los propietarios.</span></h1>
+          <h1 id="hero-titulo" class="reveal">
+            <span class="hero-kicker">Administradora de condominios en Santo Domingo desde 2010</span>
+            <span class="hero-headline">Transparencia total: <span>las cuentas de su condominio siempre en manos de los propietarios.</span></span>
+          </h1>
           <p class="lead reveal" style="--d:.1s">ADCONSA no tiene firma en las cuentas del condominio. Nosotros cobramos, pagamos, supervisamos y le rendimos cuentas cada mes, y ustedes mantienen el control.</p>
           <div class="hero-actions reveal" style="--d:.15s">
             <a class="btn btn-primary btn-lg" href="#cotizacion" data-cta>Solicite su cotización <span class="arrow" aria-hidden="true">→</span></a>
@@ -151,7 +285,7 @@
         <header class="section-head reveal">
           <p class="eyebrow">Servicios</p>
           <h2 id="servicios-titulo">Todo lo que su condominio necesita, en un solo equipo</h2>
-          <p>Administramos condominios y torres residenciales en Santo Domingo, y adaptamos cada servicio a las necesidades de su edificio.</p>
+          <p>Como administradora de condominios y torres residenciales en Santo Domingo, adaptamos cada servicio a las necesidades de su edificio.</p>
         </header>
         <div class="grid cards">
           <article class="card reveal">
@@ -256,6 +390,22 @@
             <p>ADCONSA nació en 2010 de una experiencia personal: la frustración de vivir en un condominio mal administrado. Por eso sabemos lo que se siente ser propietario, y diseñamos nuestro servicio desde ese lugar.</p>
             <p>Hoy administramos más de 19 condominios en Santo Domingo, con un equipo uniformado, vehículos identificados y supervisión rotativa en horarios de mañana, tarde y noche.</p>
           </div>
+        </div>
+
+        <!-- Sectores (SEO local): solo sectores donde hay condominios administrados -->
+        <div class="zones reveal" id="sectores">
+          <h3>Administración de condominios en Naco, Piantini, Evaristo Morales, Bella Vista y más sectores</h3>
+          <p>Administramos condominios y torres residenciales en distintos sectores de Santo Domingo. Entre los condominios que administramos hay torres en:</p>
+          <ul class="zone-list">
+            <li>Naco</li>
+            <li>Piantini</li>
+            <li>Evaristo Morales</li>
+            <li>Bella Vista</li>
+            <li>La Julia</li>
+            <li>Honduras</li>
+            <li>Ave. Anacaona</li>
+          </ul>
+          <p>Nuestra oficina está en la Calle Rómulo Betancourt #1254, Sector Bella Vista, Santo Domingo. Si su junta de condominio busca una administradora en su sector, solicite una visita y conoceremos su edificio.</p>
         </div>
       </div>
     </section>
@@ -384,12 +534,20 @@
         </header>
         <div class="faq reveal">
           <details>
+            <summary>¿Qué incluye la administración de condominios de ADCONSA?</summary>
+            <p>Incluye el cobro de cuotas de mantenimiento, el reporte mensual de ingresos y egresos (entregado en los primeros 10 días hábiles del mes siguiente), el pago de servicios del edificio (agua, electricidad, basura, combustible, gas común, ascensor y planta eléctrica), la coordinación y supervisión de mantenimientos, la gestión de personal, la cloración semanal de cisterna y fumigación, y la asistencia a asambleas de propietarios.</p>
+          </details>
+          <details>
+            <summary>¿En qué sectores de Santo Domingo trabajan?</summary>
+            <p>Administramos condominios y torres residenciales en Santo Domingo, en sectores como Naco, Piantini, Evaristo Morales, Bella Vista, La Julia, Honduras y Ave. Anacaona. Nuestra oficina está en Bella Vista, en la Calle Rómulo Betancourt #1254.</p>
+          </details>
+          <details>
             <summary>¿ADCONSA maneja el dinero del condominio?</summary>
             <p>Gestionamos los cobros y pagos, pero no tenemos firma en las cuentas: las firmas son de la Junta y nuestro acceso al banco es solo de lectura. Cada gasto extraordinario lleva dos cotizaciones y la aprobación escrita de la Junta.</p>
           </details>
           <details>
             <summary>¿Cuánto cuesta la administración?</summary>
-            <p>Preparamos cada propuesta después de visitar el edificio y conocer sus necesidades. Solicite una visita y le contactamos para coordinarla.</p>
+            <p>La tarifa se define luego de visitar el edificio. Conocemos el condominio y sus necesidades, y le presentamos una propuesta clara. Solicite una visita y le contactamos para coordinarla.</p>
           </details>
           <details>
             <summary>¿Desde cuándo trabaja ADCONSA?</summary>

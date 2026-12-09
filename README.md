@@ -3,8 +3,8 @@
 Página única estática para **ADCONSA**, administración de condominios en Santo Domingo desde 2010.
 HTML + CSS + JS vanilla, sin build ni dependencias externas (la tipografía se sirve desde el propio sitio).
 
-Versión de prueba publicada (oculta de buscadores: `noindex` + `robots.txt` con `Disallow: /`):
-https://pfdez27.github.io/adconsa-web/
+Sitio publicado en el dominio definitivo (indexable por buscadores):
+https://www.adconsasrl.com/
 
 ## Estructura
 
@@ -65,9 +65,11 @@ python3 scripts/capturas.py        # regenera capturas y comprueba scroll horizo
 - [ ] **WhatsApp**: `18093049035` es provisional (= teléfono principal). Confirmar en `js/config.js`.
 - [ ] **Dominio (SUPUESTO)**: `https://www.adconsasrl.com/` deducido del correo `sc@adconsasrl.com`
       (ni el brandbook ni las propuestas lo nombran). Usado en `canonical`, `og:url` y JSON-LD.
-- [ ] `og:image`, `twitter:image` y el logo del JSON-LD apuntan a github.io; cambiarlos al dominio definitivo.
+- [x] `og:image`, `twitter:image` y el logo del JSON-LD apuntan a https://www.adconsasrl.com/.
 - [ ] `FORM_ENDPOINT` vacío: crear Formspree (o similar) si se quiere recibir el formulario por correo.
-- [ ] Al publicar en el dominio definitivo: quitar `noindex` de `index.html` y el `Disallow` de `robots.txt`.
+- [x] Quitado `noindex` de `index.html`; `robots.txt` permite indexar y declara `sitemap.xml` (dic 2026).
+- [x] SEO local: title/description/H1 con "Administradora de condominios en Santo Domingo", JSON-LD
+      ProfessionalService/LocalBusiness + FAQPage, bloque de sectores, favicon.ico en la raíz.
 - [ ] El texto de la sección Propuesta es el final aprobado por el CEO; el sitio no muestra precios, rangos
       ni cómo se calcula la tarifa.
 - [ ] Opcional: lista de clientes (las propuestas tienen 16 referencias; no se publicaron sin autorización),
